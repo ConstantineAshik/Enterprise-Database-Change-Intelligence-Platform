@@ -1,0 +1,107 @@
+# =============================================================================
+# Enterprise Database Change Intelligence Platform — .gitignore
+# =============================================================================
+
+# ----- Secrets & Credentials (NEVER commit these) -----
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# ----- OS & Editor -----
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/settings.json
+*.suo
+*.user
+
+# ----- Node.js -----
+node_modules/
+.npm/
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# ----- Next.js -----
+apps/web/.next/
+apps/web/out/
+apps/web/.vercel/
+
+# ----- Expo / React Native -----
+apps/mobile/.expo/
+apps/mobile/dist/
+apps/mobile/ios/build/
+apps/mobile/android/build/
+apps/mobile/android/.gradle/
+*.jks
+*.keystore
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+*.egg
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# ----- .NET / C# -----
+services/sql-gateway/bin/
+services/sql-gateway/obj/
+*.user
+*.suo
+.vs/
+TestResults/
+coverage/
+
+# ----- Docker -----
+infra/volumes/
+
+# ----- Logs -----
+*.log
+logs/
+
+# ----- Test Artifacts -----
+playwright-report/
+test-results/
+coverage/
+lcov.info
+*.lcov
+
+# ----- Build Outputs -----
+dist/
+build/
+out/
+
+# ----- MinIO local data -----
+infra/minio-data/
+
+# ----- Neo4j local data -----
+infra/neo4j-data/
+
+# ----- PostgreSQL local data -----
+infra/postgres-data/
+
+# ----- Redis local data -----
+infra/redis-data/
